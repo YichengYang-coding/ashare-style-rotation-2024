@@ -4,6 +4,7 @@
 *Re-execution & extension of my 2024 quant internship project — the question my PM asked that I couldn't fully answer then, answered now with 3.5M stock-days of data.*
 
 **TL;DR.** In 2024H1 the A-share market rotated violently from a three-year micro-cap regime to a dividend/large-value regime. I rebuilt the episode from raw data and show it was **three forces on two clocks**: (1) a crowded small-cap complex (2023 premium **+51%, IR 4.1**) force-liquidated in February through a derivatives channel; (2) a **permanent regulatory repricing of shell value** in April; (3) a **slow dividend re-rating** running since Nov-2023 that both shocks accelerated but neither created.
+**→ [Read the full report](reports/REPORT_EN.md)**
 
 ![Long-history small-cap premium](figures/smb_long_history.png)
 
